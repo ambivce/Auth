@@ -43,7 +43,7 @@ export const tasks = pgTable('tasks', {
   updatedAt: timestamp('updated_at').defaultNow().notNull(),
 });
 
-export const User = typeof users.$inferSelect;
-export const NewUser = typeof users.$inferInsert;
-export const Task = typeof tasks.$inferSelect;
-export const NewTask = typeof tasks.$inferInsert;
+export type User = typeof users.$inferSelect;
+export type NewUser = typeof users.$inferInsert;
+export type Task = typeof tasks.$inferSelect;
+export type NewTask = typeof tasks.$inferInsert;
