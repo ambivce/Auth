@@ -19,7 +19,7 @@ export const users = pgTable('users', {
   verificationToken: text('verification_token'),
   verificationTokenExpiresAt: timestamp('verification_token_expires_at'),
   resetToken: text('reset_token'),
-  resetTokenExpiresAt: timestamp('reseet_token_expires_at'),
+  resetTokenExpiresAt: timestamp('reset_token_expires_at'),
   refreshTokenHash: text('refresh_token_hash'),
   createdAt: timestamp('created_at').defaultNow().notNull(),
   updatedAt: timestamp('updated_at').defaultNow().notNull(),
